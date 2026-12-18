@@ -36,7 +36,7 @@ I use GitHub to document what I learn, develop reusable utilities, and turn repe
 | :--- | :--- |
 | **IT Support Toolkit** | A curated collection of diagnostic, maintenance and troubleshooting utilities. |
 | **Password Manager** | An offline-first personal password vault and generator with encrypted storage and backup support. |
-| **Game AI Lab** | Strategy research, simulation and testing for original domino-playing algorithms. |
+| **Game AI Lab** | Research, development, simulation, and testing of artificial intelligence and decision-making algorithms. |
 
 Project repositories and release links will be added when they are ready for public use.
 
